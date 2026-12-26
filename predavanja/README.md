@@ -18,5 +18,7 @@
 9. [Потпуно повезане неуронске мреже](2026-2027/09_neuronske_mreze.pdf)
 10. [Конволутивне неуронске мреже](2026-2027/10_konvolutivne_mreze.pdf)
 11. [Аутоенкодери](2026-2027/11_autoenkoderi.pdf)
+12. [GAN, дифузија и score matching](2026-2027/12_gan_difuzija.pdf)
+13. [Трансформери](2026-2027/13_transformeri.pdf)
 
 ## [Материјали из претходних година](prethodni-materijali/README.md)
